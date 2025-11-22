@@ -1,0 +1,24 @@
+<html>
+<head>
+<title>Bilangan Ganjil Kecuali Kelipatan 5</title>
+<script>
+function tampilkan() {
+    var batas = window.prompt("Masukkan batas atas:");
+    var hasil = "";
+
+    for (var x = 1; x <= batas; x++) {
+        if (x % 2 != 0 && x % 5 != 0) {
+            hasil += x + ", ";
+        }
+    }
+
+    document.getElementById("output").innerHTML = hasil;
+}
+</script>
+</head>
+<body>
+<h3>Bilangan Ganjil Kecuali Kelipatan 5</h3>
+<button onclick="tampilkan()">Tampilkan</button>
+<p id="output"></p>
+</body>
+</html>
